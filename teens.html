@@ -142,6 +142,23 @@ a.link img.link-img{position:absolute;inset:0;width:100%;height:100%;border:0;bo
 a.link>span{position:relative;z-index:2;color:#000;background:rgba(255,250,240,.92);border:1.5px solid rgba(201,150,46,.7);border-radius:18px;padding:10px 16px;width:100%}
 a.link small{color:#222}
 .feature .card h2,.feature .card p{color:#000}
+
+/* «افتحي الكتاب» enlarged window with X — جوج 2026-12-29 */
+.book-lightbox{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(45,10,35,.90);backdrop-filter:blur(8px)}
+.book-lightbox.open{display:flex}
+.book-lightbox-panel{position:relative;width:min(1240px,97vw);max-height:95dvh;overflow:auto;background:linear-gradient(180deg,#fffaf0,#fdeef4);border:2px solid rgba(201,150,46,.85);border-radius:30px;padding:34px clamp(18px,4vw,46px) 38px;box-shadow:0 34px 90px rgba(0,0,0,.55);animation:bookPop .35s ease;text-align:center}
+@keyframes bookPop{from{opacity:0;transform:scale(.94) translateY(16px)}to{opacity:1;transform:none}}
+.book-lightbox-close{position:sticky;top:0;float:inline-end;width:56px;height:56px;margin:-14px -12px 0 0;border:2px solid rgba(201,150,46,.9);border-radius:50%;background:linear-gradient(145deg,#c2185b,#e8b64c);color:#fff;font-family:Arial,sans-serif;font-size:2.2rem;line-height:1;cursor:pointer;box-shadow:0 12px 28px rgba(194,24,91,.45);z-index:3}
+.book-lightbox-close:hover{transform:scale(1.08)}
+.book-lightbox-close:focus-visible{outline:3px solid #000;outline-offset:3px}
+.book-lightbox h3{color:#000;font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.6;text-align:center;margin:8px auto 22px;max-width:900px}
+.book-lightbox-pages{display:grid;grid-template-columns:1fr 1fr;gap:20px;background:linear-gradient(90deg,#f3e3d3,#fffaf2 48%,#e8d5c0 50%,#fffaf2 52%,#f3e3d3);border-radius:20px;padding:clamp(12px,2.5vw,26px);box-shadow:inset 0 0 34px rgba(122,45,82,.20)}
+.book-lightbox-pages img{width:100%;height:auto;max-height:74dvh;object-fit:contain;background:#fff;border-radius:12px;display:block;cursor:zoom-in;box-shadow:0 14px 34px rgba(122,45,82,.22)}
+.book-lightbox-pages img.zoomed{grid-column:1/-1;max-height:none;cursor:zoom-out}
+.book-lightbox-hint{color:#000;font-size:1.12rem;text-align:center;margin-top:22px;line-height:1.9}
+.cover-wrap{cursor:zoom-in}
+body.book-lightbox-locked{overflow:hidden}
+@media(max-width:700px){.book-lightbox{padding:8px}.book-lightbox-panel{width:99vw;max-height:98dvh;border-radius:24px;padding:28px 14px 30px}.book-lightbox-pages{grid-template-columns:1fr;gap:18px}.book-lightbox-pages img{max-height:none}.book-lightbox-close{width:52px;height:52px}}
 </style>
 </head>
 <body>
@@ -258,6 +275,75 @@ a.link small{color:#222}
   var saved="ar";
   try{saved=localStorage.getItem("kitabat-lang")||"ar";}catch(e){}
   apply(saved==="en"?"en":"ar");
+})();
+</script>
+
+<div class="book-lightbox" id="bookLightbox" role="dialog" aria-modal="true" aria-labelledby="bookLightboxTitle" hidden>
+  <div class="book-lightbox-panel">
+    <button class="book-lightbox-close" id="bookLightboxClose" type="button" aria-label="إغلاق">&times;</button>
+    <h3 id="bookLightboxTitle"></h3>
+    <div class="book-lightbox-pages" id="bookLightboxPages"></div>
+    <p class="book-lightbox-hint" id="bookLightboxHint"></p>
+  </div>
+</div>
+<script>
+(function(){
+  var modal=document.getElementById("bookLightbox");
+  if(!modal)return;
+  var title=document.getElementById("bookLightboxTitle");
+  var pages=document.getElementById("bookLightboxPages");
+  var hint=document.getElementById("bookLightboxHint");
+  var closeBtn=document.getElementById("bookLightboxClose");
+  var lastButton=null;
+  function isEn(){return window.__kitabatLang==="en";}
+  function openBook(card,button){
+    if(!card)return;
+    var imgs=card.querySelectorAll(".open-book img");
+    if(!imgs.length)return;
+    lastButton=button||null;
+    var h=card.querySelector("h3");
+    title.textContent=h?h.textContent.trim():"";
+    title.dir=h&&h.dir?h.dir:"";
+    pages.innerHTML="";
+    imgs.forEach(function(src){
+      var img=document.createElement("img");
+      img.src=src.getAttribute("src");
+      img.alt=src.alt||title.textContent;
+      img.title=isEn()?"Tap to enlarge":"اضغطي للتكبير";
+      img.addEventListener("click",function(){img.classList.toggle("zoomed");});
+      pages.appendChild(img);
+    });
+    hint.textContent=isEn()?"Tap a page to make it even bigger · Tap × to close":"اضغطي أي صفحة لتكبيرها أكثر · واضغطي × للإغلاق";
+    closeBtn.setAttribute("aria-label",isEn()?"Close":"إغلاق");
+    if(lastButton&&lastButton.classList.contains("peek"))lastButton.setAttribute("aria-expanded","true");
+    modal.hidden=false;
+    requestAnimationFrame(function(){modal.classList.add("open");});
+    document.body.classList.add("book-lightbox-locked");
+    closeBtn.focus();
+  }
+  function closeBook(){
+    modal.classList.remove("open");
+    modal.hidden=true;
+    document.body.classList.remove("book-lightbox-locked");
+    if(lastButton){
+      if(lastButton.classList.contains("peek"))lastButton.setAttribute("aria-expanded","false");
+      lastButton.focus();
+    }
+  }
+  document.querySelectorAll(".peek").forEach(function(btn){
+    btn.setAttribute("aria-haspopup","dialog");
+  });
+  document.addEventListener("click",function(ev){
+    var peek=ev.target.closest?ev.target.closest(".peek"):null;
+    var cover=ev.target.closest?ev.target.closest(".cover-wrap"):null;
+    if(peek){ev.preventDefault();ev.stopPropagation();openBook(peek.closest(".book"),peek);}
+    else if(cover){ev.preventDefault();openBook(cover.closest(".book"),cover);}
+  },true);
+  closeBtn.addEventListener("click",closeBook);
+  modal.addEventListener("click",function(ev){if(ev.target===modal)closeBook();});
+  document.addEventListener("keydown",function(ev){
+    if(ev.key==="Escape"&&modal.classList.contains("open"))closeBook();
+  });
 })();
 </script>
 </body>
