@@ -8,7 +8,7 @@
 <meta property="og:title" content="كتابة لحظة | كتب جوانا البلوشي">
 <meta property="og:description" content="كلّ شيء بدأ بحرف... وانتهى بحكاية">
 <meta property="og:image" content="assets/hero.webp">
-<link rel="icon" href="assets/logo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23c2185b%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e8b64c%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22url%28%23g%29%22/%3E%3Cpath%20d%3D%22M32%2020c-4-3.4-9.5-4.4-15-3v25c5.5-1.4%2011-.4%2015%203%204-2.6%209.5-4.4%2015-3V17c-5.5-1.4-11-.4-15%203Z%22%20fill%3D%22none%22%20stroke%3D%22%23fff8ee%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M32%2020v25%22%20stroke%3D%22%23fff8ee%22%20stroke-width%3D%223%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
@@ -98,197 +98,214 @@ nav a.active{background:linear-gradient(90deg,#c2185b,#e8b64c);color:#fff}
 #langToggle:hover{transform:scale(1.05)}
 html[dir="ltr"] body{font-family:"Segoe UI",Tahoma,serif}
 html[dir="ltr"] .hero .tag,html[dir="ltr"] .section .sub,html[dir="ltr"] .door p{line-height:1.7}
+
+/* Luxury icon system — جوج 2026-12-29 */
+.lux-ic{flex:none;vertical-align:-.22em}
+nav a{display:inline-flex;align-items:center;gap:7px}
+.nav-ic{width:19px;height:19px;color:#c2185b;background:linear-gradient(145deg,#fff,#f7dbe8);border:1px solid rgba(201,150,46,.65);border-radius:50%;padding:3px;box-shadow:0 3px 9px rgba(122,45,82,.18)}
+nav a.active .nav-ic{color:#7a2d52;background:linear-gradient(145deg,#fff8ee,#f5d78e)}
+#langToggle{display:inline-flex;align-items:center;gap:7px}
+#langToggle .nav-ic{color:#7a2d52;background:rgba(255,248,238,.92)}
+.door .ic{width:86px;height:86px;margin:0 auto;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff8ee,#f7dbe8 58%,#eec3d6);border:2px solid rgba(201,150,46,.75);box-shadow:0 14px 30px rgba(122,45,82,.20),inset 0 0 0 6px rgba(255,255,255,.55)}
+.door-ic{width:48px;height:48px;color:#a3134f;filter:drop-shadow(0 3px 5px rgba(201,150,46,.35))}
+.intro-ic{width:112px;height:112px;color:#f5d78e;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.orn-ic{width:30px;height:30px;color:#e8b64c}
+a.link svg{width:52px!important;height:52px;padding:12px;border-radius:50%;fill:#fff!important;background:linear-gradient(145deg,#c2185b,#e8b64c);border:2px solid rgba(255,248,238,.9);box-shadow:0 10px 24px rgba(194,24,91,.30)}
+.peek,.lulu,.btn,.go,#skip{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.peek::before,.lulu::after,.btn::after,.go::after,#skip::after{content:"";width:19px;height:19px;flex:none;background:currentColor;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
+.peek::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.5C10 4.8 7.2 4.3 4.5 5v13c2.7-.7 5.5-.2 7.5 1.5 2-1.7 4.8-2.2 7.5-1.5V5c-2.7-.7-5.5-.2-7.5 1.5Z'/%3E%3Cpath d='M12 6.5v13'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.5C10 4.8 7.2 4.3 4.5 5v13c2.7-.7 5.5-.2 7.5 1.5 2-1.7 4.8-2.2 7.5-1.5V5c-2.7-.7-5.5-.2-7.5 1.5Z'/%3E%3Cpath d='M12 6.5v13'/%3E%3C/svg%3E")}
+.lulu::after,.btn::after,.go::after,#skip::after{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m12 3 1.7 5.2L19 10l-5.3 1.8L12 17l-1.7-5.2L5 10l5.3-1.8Z'/%3E%3Ccircle cx='19' cy='18' r='1.4'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m12 3 1.7 5.2L19 10l-5.3 1.8L12 17l-1.7-5.2L5 10l5.3-1.8Z'/%3E%3Ccircle cx='19' cy='18' r='1.4'/%3E%3C/svg%3E")}
 </style>
 </head>
 <body>
 <div class="sparkles" aria-hidden="true" id="sparkles"></div>
-<nav><a href="index.html">الرئيسية</a><a href="kids.html" class="active" aria-current="page">أطفال</a><a href="teens.html">مراهقين</a><a href="adults.html">كبار</a><a href="links.html">روابطنا</a><button id="langToggle" type="button">English</button></nav>
+<nav><a href="index.html"><svg class="lux-ic nav-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10v9h11v-9"/><path d="M10 19v-5h4v5"/><path d="m12 2.5.7 1.8L14.5 5l-1.8.7L12 7.5l-.7-1.8L9.5 5l1.8-.7z" fill="currentColor" stroke="none"/></svg>الرئيسية</a><a href="kids.html" class="active" aria-current="page"><svg class="lux-ic nav-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 4.8 7.2 4.3 4.5 5v13c2.7-.7 5.5-.2 7.5 1.5 2-1.7 4.8-2.2 7.5-1.5V5c-2.7-.7-5.5-.2-7.5 1.5Z"/><path d="M12 6.5v13"/><path d="m12 9 .9 1.9 2.1.3-1.5 1.5.4 2.1-1.9-1-1.9 1 .4-2.1L9 11.2l2.1-.3z" fill="currentColor" stroke="none"/></svg>أطفال</a><a href="teens.html"><svg class="lux-ic nav-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.5c1.8 2 1.8 4.2 0 5.8-1.8-1.6-1.8-3.8 0-5.8ZM12 20.5c-1.8-2-1.8-4.2 0-5.8 1.8 1.6 1.8 3.8 0 5.8ZM3.5 12c2-1.8 4.2-1.8 5.8 0-1.6 1.8-3.8 1.8-5.8 0ZM20.5 12c-2 1.8-4.2 1.8-5.8 0 1.6-1.8 3.8-1.8 5.8 0Z"/></svg>مراهقين</a><a href="adults.html"><svg class="lux-ic nav-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 18 1.2-9L10 13l2-7 2 7 4.8-4L20 18Z"/><path d="M5 21h14"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg>كبار</a><a href="links.html"><svg class="lux-ic nav-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12.5" rx="2.5"/><path d="m4.5 7.5 7.5 6 7.5-6"/><path d="M12 16.8s-2-1.2-2-2.5c0-.8.6-1.3 1.2-1.3.4 0 .7.2.8.5.1-.3.4-.5.8-.5.6 0 1.2.5 1.2 1.3 0 1.3-2 2.5-2 2.5Z" fill="currentColor" stroke="none"/></svg>روابطنا</a><button id="langToggle" type="button"><svg class="lux-ic nav-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.5 5.2 3.5 8.5s-1.1 6.1-3.5 8.5c-2.4-2.4-3.5-5.2-3.5-8.5s1.1-6.1 3.5-8.5Z"/></svg><span>English</span></button></nav>
 <header class="page-head">
   <a href="index.html"><img class="logo" src="assets/logo.jpg" alt="شعار كتابة لحظة"></a>
   <div class="handle">@kitabat.lahza · Jowana Albloushi</div>
   <a class="back-home" href="index.html">→ ارجعي للرئيسية</a>
 </header>
 <section id="kids" class="section">
-  <h2 class="reveal"><span class="orn">✦</span> أطفال <span class="orn">✦</span></h2>
+  <h2 class="reveal"><svg class="lux-ic orn-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.7 5.2L19 10l-5.3 1.8L12 17l-1.7-5.2L5 10l5.3-1.8Z" fill="currentColor" stroke="none"/><circle cx="19" cy="18" r="1.2" fill="currentColor" stroke="none"/><circle cx="5" cy="18.5" r=".9" fill="currentColor" stroke="none"/></svg> أطفال <svg class="lux-ic orn-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.7 5.2L19 10l-5.3 1.8L12 17l-1.7-5.2L5 10l5.3-1.8Z" fill="currentColor" stroke="none"/><circle cx="19" cy="18" r="1.2" fill="currentColor" stroke="none"/><circle cx="5" cy="18.5" r=".9" fill="currentColor" stroke="none"/></svg></h2>
   <p class="sub reveal">قصص عربية وإنجليزية وأنشطة وتعليم وحفظ سور قصيرة للصغار · 25 كتاب</p>
   <div class="grid"><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/fanoos-noor-cover.jpg" alt="غلاف فانوس نور الصغير"><span class="shine"></span></div>
   <h3 >فانوس نور الصغير</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/fanoos-noor-in1.jpg" alt="صفحة من داخل فانوس نور الصغير"><img loading="lazy" src="assets/books/fanoos-noor-in2.jpg" alt="صفحة من داخل فانوس نور الصغير"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%81%D8%A7%D9%86%D9%88%D8%B3-%D9%86%D9%88%D8%B1-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1/paperback/product-m29emrr.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%81%D8%A7%D9%86%D9%88%D8%B3-%D9%86%D9%88%D8%B1-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1/paperback/product-m29emrr.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/sahaba-cover.jpg" alt="غلاف سحابة تبحث عن بيتها"><span class="shine"></span></div>
   <h3 >سحابة تبحث عن بيتها</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/sahaba-in1.jpg" alt="صفحة من داخل سحابة تبحث عن بيتها"><img loading="lazy" src="assets/books/sahaba-in2.jpg" alt="صفحة من داخل سحابة تبحث عن بيتها"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%B3%D8%AD%D8%A7%D8%A8%D8%A9-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%A8%D9%8A%D8%AA%D9%87%D8%A7/paperback/product-p6zmy7y.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%B3%D8%AD%D8%A7%D8%A8%D8%A9-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%A8%D9%8A%D8%AA%D9%87%D8%A7/paperback/product-p6zmy7y.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/starfish-cover.jpg" alt="غلاف نجمة البحر الخجولة"><span class="shine"></span></div>
   <h3 >نجمة البحر الخجولة</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/starfish-in1.jpg" alt="صفحة من داخل نجمة البحر الخجولة"><img loading="lazy" src="assets/books/starfish-in2.jpg" alt="صفحة من داخل نجمة البحر الخجولة"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%86%D8%AC%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%AE%D8%AC%D9%88%D9%84%D8%A9/paperback/product-gjeknd9.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%86%D8%AC%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%AE%D8%AC%D9%88%D9%84%D8%A9/paperback/product-gjeknd9.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/golden-key-cover.jpg" alt="غلاف مفتاح الحديقة الذهبي"><span class="shine"></span></div>
   <h3 >مفتاح الحديقة الذهبي</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/golden-key-in1.jpg" alt="صفحة من داخل مفتاح الحديقة الذهبي"><img loading="lazy" src="assets/books/golden-key-in2.jpg" alt="صفحة من داخل مفتاح الحديقة الذهبي"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%85%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A/paperback/product-45zggj7.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%85%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A/paperback/product-45zggj7.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/raindrop-cover.jpg" alt="غلاف قطرة مطر شجاعة"><span class="shine"></span></div>
   <h3 >قطرة مطر شجاعة</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/raindrop-in1.jpg" alt="صفحة من داخل قطرة مطر شجاعة"><img loading="lazy" src="assets/books/raindrop-in2.jpg" alt="صفحة من داخل قطرة مطر شجاعة"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%82%D8%B7%D8%B1%D8%A9-%D9%85%D8%B7%D8%B1-%D8%B4%D8%AC%D8%A7%D8%B9%D8%A9/paperback/product-m299g4j.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%82%D8%B7%D8%B1%D8%A9-%D9%85%D8%B7%D8%B1-%D8%B4%D8%AC%D8%A7%D8%B9%D8%A9/paperback/product-m299g4j.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/owl-cover.jpg" alt="غلاف بومة الليل والكتاب"><span class="shine"></span></div>
   <h3 >بومة الليل والكتاب</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/owl-in1.jpg" alt="صفحة من داخل بومة الليل والكتاب"><img loading="lazy" src="assets/books/owl-in2.jpg" alt="صفحة من داخل بومة الليل والكتاب"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%A8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8/paperback/product-w4ndym5.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%A8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8/paperback/product-w4ndym5.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/wishing-tree-cover.jpg" alt="غلاف شجرة الأمنيات الصغيرة"><span class="shine"></span></div>
   <h3 >شجرة الأمنيات الصغيرة</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/wishing-tree-in1.jpg" alt="صفحة من داخل شجرة الأمنيات الصغيرة"><img loading="lazy" src="assets/books/wishing-tree-in2.jpg" alt="صفحة من داخل شجرة الأمنيات الصغيرة"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%B4%D8%AC%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9/paperback/product-yv425q8.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%B4%D8%AC%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9/paperback/product-yv425q8.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/spark-moonseed-cover.jpg" alt="غلاف Spark and the Moonseed"><span class="shine"></span></div>
   <h3 dir="ltr">Spark and the Moonseed</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/spark-moonseed-in1.jpg" alt="صفحة من داخل Spark and the Moonseed"><img loading="lazy" src="assets/books/spark-moonseed-in2.jpg" alt="صفحة من داخل Spark and the Moonseed"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/spark-and-the-moonseed/paperback/product-45zdgry.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/spark-and-the-moonseed/paperback/product-45zdgry.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/secret-garden-cover.jpg" alt="غلاف The Secret Garden of Moonlight"><span class="shine"></span></div>
   <h3 dir="ltr">The Secret Garden of Moonlight</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/secret-garden-in1.jpg" alt="صفحة من داخل The Secret Garden of Moonlight"><img loading="lazy" src="assets/books/secret-garden-in2.jpg" alt="صفحة من داخل The Secret Garden of Moonlight"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-secret-garden-of-moonlight/paperback/product-e7gnv2g.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-secret-garden-of-moonlight/paperback/product-e7gnv2g.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/moonseed-lantern-cover.jpg" alt="غلاف The Moonseed Lantern Parade"><span class="shine"></span></div>
   <h3 dir="ltr">The Moonseed Lantern Parade</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/moonseed-lantern-in1.jpg" alt="صفحة من داخل The Moonseed Lantern Parade"><img loading="lazy" src="assets/books/moonseed-lantern-in2.jpg" alt="صفحة من داخل The Moonseed Lantern Parade"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-moonseed-lantern-parade/paperback/product-kvqgk7e.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-moonseed-lantern-parade/paperback/product-kvqgk7e.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/pippa-cover.jpg" alt="غلاف Pippa and the Rain Boots"><span class="shine"></span></div>
   <h3 dir="ltr">Pippa and the Rain Boots</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/pippa-in1.jpg" alt="صفحة من داخل Pippa and the Rain Boots"><img loading="lazy" src="assets/books/pippa-in2.jpg" alt="صفحة من داخل Pippa and the Rain Boots"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/pippa-and-the-rain-boots/paperback/product-84gqr4g.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/pippa-and-the-rain-boots/paperback/product-84gqr4g.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/lighthouse-cover.jpg" alt="غلاف The Brave Little Lighthouse"><span class="shine"></span></div>
   <h3 dir="ltr">The Brave Little Lighthouse</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/lighthouse-in1.jpg" alt="صفحة من داخل The Brave Little Lighthouse"><img loading="lazy" src="assets/books/lighthouse-in2.jpg" alt="صفحة من داخل The Brave Little Lighthouse"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-brave-little-lighthouse/paperback/product-v8e5rgd.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-brave-little-lighthouse/paperback/product-v8e5rgd.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/milo-cover.jpg" alt="غلاف Milo&#x27;s Pocket Garden"><span class="shine"></span></div>
   <h3 dir="ltr">Milo&#x27;s Pocket Garden</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/milo-in1.jpg" alt="صفحة من داخل Milo&#x27;s Pocket Garden"><img loading="lazy" src="assets/books/milo-in2.jpg" alt="صفحة من داخل Milo&#x27;s Pocket Garden"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/milos-pocket-garden/paperback/product-yv4669z.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/milos-pocket-garden/paperback/product-yv4669z.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/dragon-cover.jpg" alt="غلاف The Sleepy Dragon Bakery"><span class="shine"></span></div>
   <h3 dir="ltr">The Sleepy Dragon Bakery</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/dragon-in1.jpg" alt="صفحة من داخل The Sleepy Dragon Bakery"><img loading="lazy" src="assets/books/dragon-in2.jpg" alt="صفحة من داخل The Sleepy Dragon Bakery"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-sleepy-dragon-bakery/paperback/product-7k22dky.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-sleepy-dragon-bakery/paperback/product-7k22dky.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/luna-cover.jpg" alt="غلاف Luna and the Lost Kite"><span class="shine"></span></div>
   <h3 dir="ltr">Luna and the Lost Kite</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/luna-in1.jpg" alt="صفحة من داخل Luna and the Lost Kite"><img loading="lazy" src="assets/books/luna-in2.jpg" alt="صفحة من داخل Luna and the Lost Kite"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/luna-and-the-lost-kite/paperback/product-yv4dyej.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/luna-and-the-lost-kite/paperback/product-yv4dyej.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/seashell-cover.jpg" alt="غلاف The Singing Seashell"><span class="shine"></span></div>
   <h3 dir="ltr">The Singing Seashell</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/seashell-in1.jpg" alt="صفحة من داخل The Singing Seashell"><img loading="lazy" src="assets/books/seashell-in2.jpg" alt="صفحة من داخل The Singing Seashell"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-singing-seashell/paperback/product-yv425r8.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/the-singing-seashell/paperback/product-yv425r8.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/mazes-cover.jpg" alt="غلاف Amazing Mazes for Kids Ages 4-8"><span class="shine"></span></div>
   <h3 dir="ltr">Amazing Mazes for Kids Ages 4-8</h3>
   <p class="meta">64 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/mazes-in1.jpg" alt="صفحة من داخل Amazing Mazes for Kids Ages 4-8"><img loading="lazy" src="assets/books/mazes-in2.jpg" alt="صفحة من داخل Amazing Mazes for Kids Ages 4-8"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/amazing-mazes-for-kids-ages-4-8/paperback/product-v8e2gnm.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/amazing-mazes-for-kids-ages-4-8/paperback/product-v8e2gnm.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/math-ar-cover.jpg" alt="غلاف مغامرات الرياضيات للأطفال 6-8 سنوات"><span class="shine"></span></div>
   <h3 >مغامرات الرياضيات للأطفال 6-8 سنوات</h3>
   <p class="meta">64 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/math-ar-in1.jpg" alt="صفحة من داخل مغامرات الرياضيات للأطفال 6-8 سنوات"><img loading="lazy" src="assets/books/math-ar-in2.jpg" alt="صفحة من داخل مغامرات الرياضيات للأطفال 6-8 سنوات"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-6-8-%D8%B3%D9%86%D9%88%D8%A7%D8%AA/paperback/product-m29em9r.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-6-8-%D8%B3%D9%86%D9%88%D8%A7%D8%AA/paperback/product-m29em9r.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/coloring-cover.jpg" alt="غلاف Cute and Magical Coloring Book for Kids Ages 4-8"><span class="shine"></span></div>
   <h3 dir="ltr">Cute and Magical Coloring Book for Kids Ages 4-8</h3>
   <p class="meta">64 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/coloring-in1.jpg" alt="صفحة من داخل Cute and Magical Coloring Book for Kids Ages 4-8"><img loading="lazy" src="assets/books/coloring-in2.jpg" alt="صفحة من داخل Cute and Magical Coloring Book for Kids Ages 4-8"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/cute-and-magical-coloring-book-for-kids-ages-4-8/paperback/product-w4n8ev5.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/cute-and-magical-coloring-book-for-kids-ages-4-8/paperback/product-w4n8ev5.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/letters-numbers-cover.jpg" alt="غلاف حروفي وأرقامي: أنشطة تعليمية للأطفال 4-6 سنوات"><span class="shine"></span></div>
   <h3 >حروفي وأرقامي: أنشطة تعليمية للأطفال 4-6 سنوات</h3>
   <p class="meta">64 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/letters-numbers-in1.jpg" alt="صفحة من داخل حروفي وأرقامي: أنشطة تعليمية للأطفال 4-6 سنوات"><img loading="lazy" src="assets/books/letters-numbers-in2.jpg" alt="صفحة من داخل حروفي وأرقامي: أنشطة تعليمية للأطفال 4-6 سنوات"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%AD%D8%B1%D9%88%D9%81%D9%8A-%D9%88%D8%A3%D8%B1%D9%82%D8%A7%D9%85%D9%8A-%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-4-6-%D8%B3%D9%86%D9%88%D8%A7%D8%AA/paperback/product-m29rd5m.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%AD%D8%B1%D9%88%D9%81%D9%8A-%D9%88%D8%A3%D8%B1%D9%82%D8%A7%D9%85%D9%8A-%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-4-6-%D8%B3%D9%86%D9%88%D8%A7%D8%AA/paperback/product-m29rd5m.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/animal-mazes-cover.jpg" alt="غلاف Magical Animal Mazes for Kids Ages 4-8"><span class="shine"></span></div>
   <h3 dir="ltr">Magical Animal Mazes for Kids Ages 4-8</h3>
   <p class="meta">64 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/animal-mazes-in1.jpg" alt="صفحة من داخل Magical Animal Mazes for Kids Ages 4-8"><img loading="lazy" src="assets/books/animal-mazes-in2.jpg" alt="صفحة من داخل Magical Animal Mazes for Kids Ages 4-8"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/magical-animal-mazes-for-kids-ages-4-8/paperback/product-nvyyrgz.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/magical-animal-mazes-for-kids-ages-4-8/paperback/product-nvyyrgz.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/space-math-cover.jpg" alt="غلاف مغامرات الرياضيات في الفضاء للأطفال 6-8 سنوات"><span class="shine"></span></div>
   <h3 >مغامرات الرياضيات في الفضاء للأطفال 6-8 سنوات</h3>
   <p class="meta">64 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/space-math-in1.jpg" alt="صفحة من داخل مغامرات الرياضيات في الفضاء للأطفال 6-8 سنوات"><img loading="lazy" src="assets/books/space-math-in2.jpg" alt="صفحة من داخل مغامرات الرياضيات في الفضاء للأطفال 6-8 سنوات"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-6-8-%D8%B3%D9%86%D9%88%D8%A7%D8%AA/paperback/product-w4nn2rg.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D9%84%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-6-8-%D8%B3%D9%86%D9%88%D8%A7%D8%AA/paperback/product-w4nn2rg.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/coloring-animals-cover.jpg" alt="غلاف Sweet Animals and Rainbows Coloring Book for Kids Ages 4-8"><span class="shine"></span></div>
   <h3 dir="ltr">Sweet Animals and Rainbows Coloring Book for Kids Ages 4-8</h3>
   <p class="meta">64 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/coloring-animals-in1.jpg" alt="صفحة من داخل Sweet Animals and Rainbows Coloring Book for Kids Ages 4-8"><img loading="lazy" src="assets/books/coloring-animals-in2.jpg" alt="صفحة من داخل Sweet Animals and Rainbows Coloring Book for Kids Ages 4-8"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/sweet-animals-and-rainbows-coloring-book-for-kids-ages-4-8/paperback/product-je4gyvk.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/sweet-animals-and-rainbows-coloring-book-for-kids-ages-4-8/paperback/product-je4gyvk.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/abc-tracing-cover.jpg" alt="غلاف ABC Animal Tracing Workbook for Kids Ages 4-6"><span class="shine"></span></div>
   <h3 dir="ltr">ABC Animal Tracing Workbook for Kids Ages 4-6</h3>
   <p class="meta">64 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/abc-tracing-in1.jpg" alt="صفحة من داخل ABC Animal Tracing Workbook for Kids Ages 4-6"><img loading="lazy" src="assets/books/abc-tracing-in2.jpg" alt="صفحة من داخل ABC Animal Tracing Workbook for Kids Ages 4-6"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/abc-animal-tracing-workbook-for-kids-ages-4-6/paperback/product-45zp9gp.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/abc-animal-tracing-workbook-for-kids-ages-4-6/paperback/product-45zp9gp.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article><article class="book reveal">
   <div class="cover-wrap"><img loading="lazy" class="cover" src="assets/books/short-surahs-cover.jpg" alt="غلاف رحلتي مع السور القصيرة"><span class="shine"></span></div>
   <h3 >رحلتي مع السور القصيرة</h3>
   <p class="meta">50 صفحة · $7.99</p>
-  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب 📖</button>
+  <button class="peek" type="button" aria-expanded="false">افتحي الكتاب</button>
   <div class="open-book" hidden><div class="pages"><img loading="lazy" src="assets/books/short-surahs-in1.jpg" alt="صفحة من داخل رحلتي مع السور القصيرة"><img loading="lazy" src="assets/books/short-surahs-in2.jpg" alt="صفحة من داخل رحلتي مع السور القصيرة"></div></div>
-  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%B1%D8%AD%D9%84%D8%AA%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1-%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D8%B1%D8%A9/paperback/product-84gpygq.html" target="_blank" rel="noopener">اطلبيه من لولو ✨</a>
+  <a class="lulu" href="https://www.lulu.com/shop/jowana-albloushi/%D8%B1%D8%AD%D9%84%D8%AA%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1-%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D8%B1%D8%A9/paperback/product-84gpygq.html" target="_blank" rel="noopener">اطلبيه من لولو</a>
 </article></div>
 </section><footer>
-  صُنع يداً بيد مع الذكاء الاصطناعي: يد اصطناعية، وذكاء بنت تفتح باباً لنفسها في حياة قاسية 🤝<br>
+  صُنع يداً بيد مع الذكاء الاصطناعي: يد اصطناعية، وذكاء بنت تفتح باباً لنفسها في حياة قاسية<br>
   Made hand in hand with AI — an artificial hand, and a girl's intelligence opening a door for herself.<br>
   © كتابة لحظة — Jowana Albloushi · الكتب تُطلب من لولو
 </footer>
@@ -302,7 +319,7 @@ html[dir="ltr"] .hero .tag,html[dir="ltr"] .section .sub,html[dir="ltr"] .door p
     btn.addEventListener("click",function(){
       var box=btn.nextElementSibling, open=box.hidden;
       box.hidden=!open; btn.setAttribute("aria-expanded",open);
-      btn.textContent=(window.__kitabatLang==="en")?(open?"Close the Book 📕":"Open the Book 📖"):(open?"سكّري الكتاب 📕":"افتحي الكتاب 📖");
+      btn.textContent=(window.__kitabatLang==="en")?(open?"Close the Book":"Open the Book"):(open?"سكّري الكتاب":"افتحي الكتاب");
     });
   });
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.08});
@@ -319,7 +336,7 @@ html[dir="ltr"] .hero .tag,html[dir="ltr"] .section .sub,html[dir="ltr"] .door p
 
 <script>
 (function(){
-  var EN={"الرئيسية": "Home", "أطفال": "Kids", "مراهقين": "Teens", "كبار": "Adults", "روابطنا": "Our Links", "→ ارجعي للرئيسية": "← Back to Home", "كلّ شيء بدأ بحرف...": "It all began with a letter...", "وانتهى بحكاية": "and ended with a story", "كتب جوانا البلوشي · كتابة لحظة": "Books by Jowana Albloushi · Kitabat Lahza", "ادخلي الحكاية ✨": "Enter the Story ✨", "حكايات وعوالم وكتب صغيرة": "Stories, worlds and little books", "وكل ما بين ذلك!": "and everything in between!", "واحد وثلاثون كتاباً مرتّبة حسب العمر: أطفال ومراهقين وكبار — قصص وأنشطة ودفاتر امتنان وعادات — كل كتاب مرة وحدة، مع صفحتين من داخله، وطلبه من": "Thirty-one books arranged by age: kids, teens and adults — stories, activities, gratitude and habit journals — each book once, with two inside pages, order it from", "لولو": "Lulu", "مباشرة.": "directly.", "استكشفي الكتب 📚": "Explore the Books 📚", "اختاري بابك": "Choose Your Door", "كل قسم بصفحة بروحه — اضغطي الباب وادخلي": "Each section has its own page — tap a door and enter", "قصص وأنشطة وتعليم وحفظ سور قصيرة للصغار": "Stories, activities, learning and short-surah memorisation for little ones", "25 كتاب": "25 books", "ادخلي ✨": "Enter ✨", "ألغاز ودفاتر امتنان وعادات ودراسة": "Puzzles, gratitude, habit and study journals", "5 كتب": "5 books", "مخططات للبنات والنساء ترتّب اليوم والهدف": "Planners for girls and women to organise the day and the goal", "1 كتاب ويكبر": "1 book and growing", "مانغا بلس وويبتون وإنستغرام ويوتيوب وكل عوالم كتابة لحظة": "MANGA Plus, WEBTOON, Instagram, YouTube and all the worlds of Kitabat Lahza", "قصص عربية وإنجليزية وأنشطة وتعليم وحفظ سور قصيرة للصغار · 25 كتاب": "Arabic and English stories, activities, learning and short-surah memorisation for little ones · 25 books", "دفاتر امتنان وعادات ودراسة وألغاز للبنات والشباب · 5 كتاب": "Gratitude, habit and study journals and puzzles for girls and teens · 5 books", "مخططات للبنات والنساء ترتّب اليوم والهدف · 1 كتاب": "Planners for girls and women to organise the day and the goal · 1 book", "قسم الكبار يبدأ بكتاب واحد بصدق، ونخطط له كتباً جديدة: دفتر امتنان للنساء، مخطط أهداف وحياة، ورواياتنا الرومانسية مطبوعة — قريباً بإذن الله، بدون حشو.": "The adults section honestly begins with one book, with new books planned: a women's gratitude journal, a life and goals planner, and our romance novels in print — coming soon, God willing, with no padding.", "50 صفحة · $7.99": "50 pages · $7.99", "64 صفحة · $7.99": "64 pages · $7.99", "افتحي الكتاب 📖": "Open the Book 📖", "سكّري الكتاب 📕": "Close the Book 📕", "اطلبيه من لولو ✨": "Order it from Lulu ✨", "فانوس نور الصغير": "The Little Light Lantern", "سحابة تبحث عن بيتها": "A Cloud Looking for Its Home", "نجمة البحر الخجولة": "The Shy Starfish", "مفتاح الحديقة الذهبي": "The Golden Garden Key", "قطرة مطر شجاعة": "The Brave Raindrop", "بومة الليل والكتاب": "The Night Owl and the Book", "شجرة الأمنيات الصغيرة": "The Little Wishing Tree", "مغامرات الرياضيات للأطفال 6-8 سنوات": "Math Adventures for Kids Ages 6-8", "حروفي وأرقامي: أنشطة تعليمية للأطفال 4-6 سنوات": "My Letters and Numbers: Educational Activities for Kids Ages 4-6", "مغامرات الرياضيات في الفضاء للأطفال 6-8 سنوات": "Space Math Adventures for Kids Ages 6-8", "رحلتي مع السور القصيرة": "My Journey with the Short Surahs", "دفتر الامتنان والأهداف للبنات 9-13 سنة": "Gratitude and Goals Journal for Girls Ages 9-13", "دفتر عاداتي ودراستي للشباب 12-18 سنة": "My Habits and Study Planner for Teens Ages 12-18", "أحدث أعمالنا · SOLD TO THE HEARTBEAT THIEF": "Our Latest Work · SOLD TO THE HEARTBEAT THIEF", "باعها خطيبها في مزاد أبوها… فاشتراها الرجل اللي يعدّ نبضات القلوب. اقرأي، وحطي لايك ومفضلة، وساعدينا نوصل أول ثلاثة 🏆": "Her fiancé sold her at her father's auction… and the man who counts heartbeats bought her. Read, like and favourite it, and help us reach the top three 🏆", "اقرأي على MANGA Plus": "Read on MANGA Plus", "WEBTOON — كتبنا كاملة": "WEBTOON — Our Complete Books", "إنستغرام": "Instagram", "فيسبوك": "Facebook", "كتابة لحظة": "Kitabat Lahza", "يوتيوب — قصص بالصور": "YouTube — Picture Stories", "بنترست — الكتب": "Pinterest — Books", "نسخ رقمية PDF": "Digital PDF Editions", "صُنع يداً بيد مع الذكاء الاصطناعي: يد اصطناعية، وذكاء بنت تفتح باباً لنفسها في حياة قاسية 🤝": "Made hand in hand with AI: an artificial hand, and a girl's intelligence opening a door for herself in a hard life 🤝", "© كتابة لحظة — Jowana Albloushi · الكتب تُطلب من لولو": "© Kitabat Lahza — Jowana Albloushi · Books are ordered from Lulu"};
+  var EN={"الرئيسية": "Home", "أطفال": "Kids", "مراهقين": "Teens", "كبار": "Adults", "روابطنا": "Our Links", "→ ارجعي للرئيسية": "← Back to Home", "كلّ شيء بدأ بحرف...": "It all began with a letter...", "وانتهى بحكاية": "and ended with a story", "كتب جوانا البلوشي · كتابة لحظة": "Books by Jowana Albloushi · Kitabat Lahza", "ادخلي الحكاية": "Enter the Story", "حكايات وعوالم وكتب صغيرة": "Stories, worlds and little books", "وكل ما بين ذلك!": "and everything in between!", "واحد وثلاثون كتاباً مرتّبة حسب العمر: أطفال ومراهقين وكبار — قصص وأنشطة ودفاتر امتنان وعادات — كل كتاب مرة وحدة، مع صفحتين من داخله، وطلبه من": "Thirty-one books arranged by age: kids, teens and adults — stories, activities, gratitude and habit journals — each book once, with two inside pages, order it from", "لولو": "Lulu", "مباشرة.": "directly.", "استكشفي الكتب": "Explore the Books", "اختاري بابك": "Choose Your Door", "كل قسم بصفحة بروحه — اضغطي الباب وادخلي": "Each section has its own page — tap a door and enter", "قصص وأنشطة وتعليم وحفظ سور قصيرة للصغار": "Stories, activities, learning and short-surah memorisation for little ones", "25 كتاب": "25 books", "ادخلي": "Enter", "ألغاز ودفاتر امتنان وعادات ودراسة": "Puzzles, gratitude, habit and study journals", "5 كتب": "5 books", "مخططات للبنات والنساء ترتّب اليوم والهدف": "Planners for girls and women to organise the day and the goal", "1 كتاب ويكبر": "1 book and growing", "مانغا بلس وويبتون وإنستغرام ويوتيوب وكل عوالم كتابة لحظة": "MANGA Plus, WEBTOON, Instagram, YouTube and all the worlds of Kitabat Lahza", "قصص عربية وإنجليزية وأنشطة وتعليم وحفظ سور قصيرة للصغار · 25 كتاب": "Arabic and English stories, activities, learning and short-surah memorisation for little ones · 25 books", "دفاتر امتنان وعادات ودراسة وألغاز للبنات والشباب · 5 كتاب": "Gratitude, habit and study journals and puzzles for girls and teens · 5 books", "مخططات للبنات والنساء ترتّب اليوم والهدف · 1 كتاب": "Planners for girls and women to organise the day and the goal · 1 book", "قسم الكبار يبدأ بكتاب واحد بصدق، ونخطط له كتباً جديدة: دفتر امتنان للنساء، مخطط أهداف وحياة، ورواياتنا الرومانسية مطبوعة — قريباً بإذن الله، بدون حشو.": "The adults section honestly begins with one book, with new books planned: a women's gratitude journal, a life and goals planner, and our romance novels in print — coming soon, God willing, with no padding.", "50 صفحة · $7.99": "50 pages · $7.99", "64 صفحة · $7.99": "64 pages · $7.99", "افتحي الكتاب": "Open the Book", "سكّري الكتاب": "Close the Book", "اطلبيه من لولو": "Order it from Lulu", "فانوس نور الصغير": "The Little Light Lantern", "سحابة تبحث عن بيتها": "A Cloud Looking for Its Home", "نجمة البحر الخجولة": "The Shy Starfish", "مفتاح الحديقة الذهبي": "The Golden Garden Key", "قطرة مطر شجاعة": "The Brave Raindrop", "بومة الليل والكتاب": "The Night Owl and the Book", "شجرة الأمنيات الصغيرة": "The Little Wishing Tree", "مغامرات الرياضيات للأطفال 6-8 سنوات": "Math Adventures for Kids Ages 6-8", "حروفي وأرقامي: أنشطة تعليمية للأطفال 4-6 سنوات": "My Letters and Numbers: Educational Activities for Kids Ages 4-6", "مغامرات الرياضيات في الفضاء للأطفال 6-8 سنوات": "Space Math Adventures for Kids Ages 6-8", "رحلتي مع السور القصيرة": "My Journey with the Short Surahs", "دفتر الامتنان والأهداف للبنات 9-13 سنة": "Gratitude and Goals Journal for Girls Ages 9-13", "دفتر عاداتي ودراستي للشباب 12-18 سنة": "My Habits and Study Planner for Teens Ages 12-18", "أحدث أعمالنا · SOLD TO THE HEARTBEAT THIEF": "Our Latest Work · SOLD TO THE HEARTBEAT THIEF", "باعها خطيبها في مزاد أبوها… فاشتراها الرجل اللي يعدّ نبضات القلوب. اقرأي، وحطي لايك ومفضلة، وساعدينا نوصل أول ثلاثة": "Her fiancé sold her at her father's auction… and the man who counts heartbeats bought her. Read, like and favourite it, and help us reach the top three", "اقرأي على MANGA Plus": "Read on MANGA Plus", "WEBTOON — كتبنا كاملة": "WEBTOON — Our Complete Books", "إنستغرام": "Instagram", "فيسبوك": "Facebook", "كتابة لحظة": "Kitabat Lahza", "يوتيوب — قصص بالصور": "YouTube — Picture Stories", "بنترست — الكتب": "Pinterest — Books", "نسخ رقمية PDF": "Digital PDF Editions", "صُنع يداً بيد مع الذكاء الاصطناعي: يد اصطناعية، وذكاء بنت تفتح باباً لنفسها في حياة قاسية": "Made hand in hand with AI: an artificial hand, and a girl's intelligence opening a door for herself in a hard life", "© كتابة لحظة — Jowana Albloushi · الكتب تُطلب من لولو": "© Kitabat Lahza — Jowana Albloushi · Books are ordered from Lulu"};
   var TITLES=["أطفال | كتابة لحظة — كتب جوانا البلوشي على لولو", "Kids | Kitabat Lahza — Books by Jowana Albloushi on Lulu"];
   var nodes=[];
   var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
@@ -338,13 +355,13 @@ html[dir="ltr"] .hero .tag,html[dir="ltr"] .section .sub,html[dir="ltr"] .door p
       // peek button may have been toggled open/closed; keep its current state word
       if(node.parentElement && node.parentElement.classList.contains("peek")){
         var open=node.parentElement.getAttribute("aria-expanded")==="true";
-        node.nodeValue=en?(open?EN["سكّري الكتاب 📕"]:EN["افتحي الكتاب 📖"]):(open?"سكّري الكتاب 📕":"افتحي الكتاب 📖");
+        node.nodeValue=en?(open?EN["سكّري الكتاب"]:EN["افتحي الكتاب"]):(open?"سكّري الكتاب":"افتحي الكتاب");
         return;
       }
       node.nodeValue=en?orig.replace(key,EN[key]):orig;
     });
     document.title=en?TITLES[1]:TITLES[0];
-    btn.textContent=en?"العربية":"English";
+    btn.querySelector("span").textContent=en?"العربية":"English";
     btn.setAttribute("aria-label",en?"Switch to Arabic":"التبديل إلى الإنجليزية");
     try{localStorage.setItem("kitabat-lang",lang);}catch(e){}
     window.__kitabatLang=lang;
